@@ -1,0 +1,368 @@
+/* ===== Colors ===== */
+.root {
+    -sawa-primary: #0f6e6a;
+    -sawa-primary-dark: #0a524f;
+    -sawa-primary-soft: #d8ecea;
+    -sawa-accent: #e9a23b;
+    -sawa-bg: #f3f7f6;
+    -sawa-surface: #ffffff;
+    -sawa-text: #17262b;
+    -sawa-muted: #5c6f73;
+    -sawa-border: #cfdcda;
+    -sawa-danger: #c0392b;
+    -sawa-success: #2e8b57;
+    -fx-font-family: "Segoe UI", "Noto Sans", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: -sawa-bg;
+    -fx-accent: -sawa-primary;
+    -fx-focus-color: -sawa-primary;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ===== Text ===== */
+.label {
+    -fx-text-fill: -sawa-text;
+}
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitle, .muted {
+    -fx-text-fill: -sawa-muted;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.error-text {
+    -fx-text-fill: -sawa-danger;
+    -fx-font-size: 13px;
+}
+
+.success-text {
+    -fx-text-fill: -sawa-success;
+}
+
+/* ===== Layout ===== */
+.brand-panel {
+    -fx-background-color: -sawa-primary;
+    -fx-padding: 40;
+}
+
+.brand-name {
+    -fx-text-fill: white;
+    -fx-font-size: 44px;
+    -fx-font-weight: bold;
+}
+
+.brand-text {
+    -fx-text-fill: #d8ecea;
+    -fx-font-size: 16px;
+}
+
+.logo-one {
+    -fx-fill: white;
+}
+
+.logo-two {
+    -fx-fill: -sawa-accent;
+    -fx-opacity: 0.9;
+}
+
+.form-panel {
+    -fx-padding: 32 56 32 56;
+}
+
+.card {
+    -fx-background-color: -sawa-surface;
+    -fx-background-radius: 14;
+    -fx-border-color: -sawa-border;
+    -fx-border-radius: 14;
+    -fx-padding: 36;
+}
+
+/* ===== Inputs ===== */
+.text-field, .password-field, .text-area {
+    -fx-background-color: -sawa-surface;
+    -fx-background-radius: 8;
+    -fx-border-color: -sawa-border;
+    -fx-border-radius: 8;
+    -fx-text-fill: -sawa-text;
+    -fx-prompt-text-fill: #8a9b9e;
+}
+
+.text-field, .password-field {
+    -fx-padding: 10 12 10 12;
+}
+
+.text-field:focused, .password-field:focused, .text-area:focused {
+    -fx-border-color: -sawa-primary;
+    -fx-border-width: 2;
+}
+
+.text-area .content {
+    -fx-background-color: -sawa-surface;
+    -fx-background-radius: 8;
+}
+
+.check-box .box {
+    -fx-background-color: -sawa-surface;
+    -fx-border-color: -sawa-border;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: -sawa-primary;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.combo-box {
+    -fx-background-color: -sawa-surface;
+    -fx-border-color: -sawa-border;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+/* ===== Buttons ===== */
+.button {
+    -fx-background-radius: 8;
+    -fx-padding: 10 18 10 18;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-background-color: -sawa-primary-soft;
+    -fx-text-fill: -sawa-primary-dark;
+}
+
+.button:hover {
+    -fx-background-color: #c5e2df;
+}
+
+.button:focused {
+    -fx-border-color: -sawa-accent;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.button-primary {
+    -fx-background-color: -sawa-primary;
+    -fx-text-fill: white;
+}
+
+.button-primary:hover {
+    -fx-background-color: -sawa-primary-dark;
+}
+
+.button-danger {
+    -fx-background-color: -sawa-danger;
+    -fx-text-fill: white;
+}
+
+.button-danger:hover {
+    -fx-background-color: #9f2f23;
+}
+
+.button-call {
+    -fx-background-color: -sawa-success;
+    -fx-text-fill: white;
+    -fx-background-radius: 30;
+}
+
+.button-call:hover {
+    -fx-background-color: #246e45;
+}
+
+.button:pressed {
+    -fx-translate-y: 1;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.hyperlink {
+    -fx-text-fill: -sawa-primary;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.hyperlink:visited {
+    -fx-text-fill: -sawa-primary;
+}
+
+.hyperlink:focused {
+    -fx-underline: true;
+}
+
+/* ===== Chat list ===== */
+.sidebar {
+    -fx-background-color: -sawa-surface;
+    -fx-border-color: transparent -sawa-border transparent transparent;
+}
+
+.list-view {
+    -fx-background-color: -sawa-surface;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.list-cell {
+    -fx-background-color: -sawa-surface;
+    -fx-text-fill: -sawa-text;
+    -fx-padding: 10 14 10 14;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: -sawa-bg;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: -sawa-primary-soft;
+}
+
+.avatar {
+    -fx-background-color: -sawa-primary-soft;
+    -fx-background-radius: 50;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-alignment: center;
+}
+
+.unread-badge {
+    -fx-background-color: -sawa-accent;
+    -fx-background-radius: 20;
+    -fx-padding: 2 8 2 8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.online-dot {
+    -fx-fill: -sawa-success;
+}
+
+/* ===== Messages ===== */
+.chat-header, .message-bar {
+    -fx-background-color: -sawa-surface;
+    -fx-padding: 12;
+    -fx-spacing: 10;
+}
+
+.bubble {
+    -fx-padding: 9 13 9 13;
+    -fx-background-radius: 14;
+}
+
+.bubble-in {
+    -fx-background-color: -sawa-surface;
+    -fx-background-radius: 14 14 14 3;
+}
+
+.bubble-out {
+    -fx-background-color: -sawa-primary;
+    -fx-background-radius: 14 14 3 14;
+}
+
+.bubble-out .label {
+    -fx-text-fill: white;
+}
+
+.message-time {
+    -fx-font-size: 11px;
+    -fx-opacity: 0.75;
+}
+
+.message-read {
+    -fx-text-fill: -sawa-accent;
+}
+
+.reply-preview {
+    -fx-border-color: transparent transparent transparent -sawa-accent;
+    -fx-border-width: 0 0 0 3;
+    -fx-padding: 0 0 0 8;
+}
+
+.attachment {
+    -fx-background-color: -sawa-bg;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+}
+
+.bubble-out .attachment {
+    -fx-background-color: -sawa-primary-dark;
+}
+
+/* ===== Scroll, tabs, menus ===== */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: -sawa-bg;
+}
+
+.scroll-bar, .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: -sawa-border;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+.tab-pane .tab-header-background {
+    -fx-background-color: -sawa-surface;
+}
+
+.tab-pane .tab {
+    -fx-background-color: -sawa-surface;
+    -fx-padding: 6 14 6 14;
+}
+
+.tab-pane .tab:selected {
+    -fx-border-color: transparent transparent -sawa-primary transparent;
+    -fx-border-width: 0 0 3 0;
+}
+
+.context-menu {
+    -fx-background-color: -sawa-surface;
+    -fx-background-radius: 8;
+    -fx-border-color: -sawa-border;
+    -fx-border-radius: 8;
+}
+
+.menu-item:focused {
+    -fx-background-color: -sawa-primary-soft;
+}
+
+.menu-item:focused .label {
+    -fx-text-fill: -sawa-text;
+}
+
+.tooltip {
+    -fx-background-color: -sawa-text;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+.dialog-pane {
+    -fx-background-color: -sawa-surface;
+}
+
+.progress-indicator {
+    -fx-progress-color: -sawa-primary;
+}

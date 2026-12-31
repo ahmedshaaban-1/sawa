@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.sawa.client.controller.LoginController" stylesheets="@../css/sawa.css">
+  <left>
+    <VBox alignment="CENTER" spacing="14" prefWidth="380" styleClass="brand-panel">
+      <Pane maxWidth="110" prefHeight="70">
+        <Circle centerX="38" centerY="35" radius="32" styleClass="logo-one"/>
+        <Circle centerX="72" centerY="35" radius="32" styleClass="logo-two"/>
+      </Pane>
+      <Label text="Sawa" styleClass="brand-name"/>
+      <Label text="Chat and call, together." styleClass="brand-text"/>
+    </VBox>
+  </left>
+  <center>
+    <VBox alignment="CENTER_LEFT" spacing="14" styleClass="form-panel">
+      <Label text="Welcome back" styleClass="title"/>
+      <Label text="Log in to see your chats." styleClass="subtitle"/>
+      <VBox spacing="4"><Label text="Phone or username" styleClass="field-label"/><TextField fx:id="loginField" promptText="01012345678"/></VBox>
+      <VBox spacing="4"><Label text="Password" styleClass="field-label"/><PasswordField fx:id="passwordField" promptText="Your password"/></VBox>
+      <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"/>
+      <Button text="Log in" onAction="#onLogin" defaultButton="true" maxWidth="Infinity" styleClass="button-primary"/>
+      <HBox spacing="6"><Label text="New to Sawa?"/><Hyperlink text="Create an account" onAction="#onRegister"/></HBox>
+    </VBox>
+  </center>
+</BorderPane>

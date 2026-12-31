@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.sawa.client.controller.ServerErrorController"
+           stylesheets="@../css/sawa.css">
+    <padding>
+        <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+    <VBox alignment="CENTER" spacing="16" maxWidth="460" maxHeight="-Infinity" styleClass="card">
+        <Pane maxWidth="130" prefHeight="70">
+            <Circle centerX="33" centerY="35" radius="28" style="-fx-fill: #0f6e6a;"/>
+            <Circle centerX="100" centerY="35" radius="28" styleClass="logo-two"/>
+        </Pane>
+        <Label text="Cannot connect to the server" styleClass="title" wrapText="true"/>
+        <Label text="Check your internet connection. Then try again." styleClass="subtitle" wrapText="true"/>
+        <Button text="Try again" onAction="#onRetry" defaultButton="true" styleClass="button-primary"/>
+    </VBox>
+</StackPane>
