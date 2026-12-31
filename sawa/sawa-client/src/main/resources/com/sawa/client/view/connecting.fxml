@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.sawa.client.controller.ConnectingController" stylesheets="@../css/sawa.css">
+  <VBox alignment="CENTER" spacing="18">
+    <Pane maxWidth="110" prefHeight="70">
+      <Circle centerX="38" centerY="35" radius="32" style="-fx-fill: #0f6e6a;"/>
+      <Circle centerX="72" centerY="35" radius="32" styleClass="logo-two"/>
+    </Pane>
+    <Label text="Sawa" styleClass="title"/>
+    <ProgressIndicator maxWidth="48" maxHeight="48"/>
+    <Label text="Connecting to the server..." styleClass="subtitle"/>
+  </VBox>
+</StackPane>
