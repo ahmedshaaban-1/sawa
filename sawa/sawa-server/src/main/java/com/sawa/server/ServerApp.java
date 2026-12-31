@@ -1,31 +1,27 @@
 package com.sawa.server;
 
+import com.sawa.rmi.ChatService;
 import com.sawa.server.db.Database;
+import com.sawa.server.rmi.ChatServiceImpl;
 
 import javax.sql.DataSource;
-import java.sql.Connection;
-import java.sql.ResultSet;
+import java.io.IOException;
+import java.rmi.registry.LocateRegistry;
+import java.rmi.registry.Registry;
 import java.sql.SQLException;
-import java.sql.Statement;
 
 public class ServerApp {
-    public static void main(String[] args) throws SQLException {
-        try {
-            DataSource dataSource = Database.getDataSource();
+    private static final int PORT = 1099;
+    private static Registry registry;
+    private static ChatServiceImpl service;
 
-            String query = "SELECT * FROM users";
+    static void main(String[] args) throws IOException, SQLException {
+        DataSource db = Database.getDataSource();
 
-            try (
-                    Connection conn = dataSource.getConnection();
-                    Statement stm = conn.createStatement();
-                    ResultSet res = stm.executeQuery(query)
-            ) {
-                while (res.next()) {
-                    System.out.println(res.getRow());
-                }
-            }
-        } finally {
-            Database.close();
-        }
+        service = new ChatServiceImpl(1100);
+        registry = LocateRegistry.createRegistry(PORT);
+        registry.rebind(ChatService.SERVICE_NAME, service);
+
+        System.out.println("Server is running on port: " + PORT);
     }
 }
