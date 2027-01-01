@@ -5,6 +5,4 @@ module com.sawa.client {
 
     exports com.sawa.client;
     opens com.sawa.client.controller to javafx.fxml;
-    exports com.sawa.client.network;
-    exports com.sawa.client.navigation;
 }

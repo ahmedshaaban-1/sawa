@@ -1,18 +1,14 @@
 package com.sawa.client.controller;
 
-import com.sawa.client.network.Connection;
-import com.sawa.client.navigation.Navigator;
-
-import java.util.concurrent.ExecutorService;
+import com.sawa.client.Navigator;
+import com.sawa.rmi.ChatService;
 
 public abstract class BaseController {
     protected Navigator navigator;
-    protected Connection connection;
-    protected ExecutorService executor;
+    protected ChatService chatService;
 
-    public void init(Navigator navigator, Connection connection, ExecutorService executor) {
+    public void init(Navigator navigator, ChatService chatService) {
         this.navigator = navigator;
-        this.connection = connection;
-        this.executor = executor;
+        this.chatService = chatService;
     }
 }
