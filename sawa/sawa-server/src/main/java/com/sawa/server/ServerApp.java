@@ -1,8 +1,12 @@
 package com.sawa.server;
 
 import com.sawa.rmi.ChatService;
+import com.sawa.server.dao.UserDao;
 import com.sawa.server.db.Database;
 import com.sawa.server.rmi.ChatServiceImpl;
+import com.sawa.server.service.AuthService;
+import com.sawa.server.session.OnlineUsers;
+import com.sawa.server.session.SessionManager;
 
 import javax.sql.DataSource;
 import java.rmi.registry.LocateRegistry;
@@ -15,8 +19,12 @@ public class ServerApp {
 
     static void main(String[] args) throws Exception {
         DataSource db = Database.getDataSource();
+        UserDao users = new UserDao(db);
+        OnlineUsers online = new OnlineUsers();
+        SessionManager sessions = new SessionManager();
+        AuthService auth = new AuthService(users, online, sessions);
 
-        service = new ChatServiceImpl(1100);
+        service = new ChatServiceImpl(auth);
         registry = LocateRegistry.createRegistry(PORT);
         registry.rebind(ChatService.SERVICE_NAME, service);
 
