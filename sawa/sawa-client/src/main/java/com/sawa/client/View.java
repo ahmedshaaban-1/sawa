@@ -1,11 +1,10 @@
-package com.sawa.client.navigation;
+package com.sawa.client;
 
 public enum View {
     CONNECTING("connecting"),
     LOGIN("login"),
     REGISTER("register"),
-    SERVER_ERROR("server-error"),
-    MAIN("main");
+    SERVER_ERROR("server-error");
 
     private final String value;
 

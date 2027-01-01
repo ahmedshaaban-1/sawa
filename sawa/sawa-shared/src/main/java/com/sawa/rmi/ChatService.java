@@ -13,12 +13,8 @@ import com.sawa.model.MessageType;
 public interface ChatService extends Remote {
   String SERVICE_NAME = "ChatService";
 
-  void register(String displayedName, String username, String phone, String password) throws RemoteException, ChatException;
-
   LoginResultDto login(String usernameOrPhone, String password, ClientCallback callback)
       throws RemoteException, ChatException;
-
-  void ping() throws RemoteException;
 
   void logout(String token) throws RemoteException, ChatException;
 

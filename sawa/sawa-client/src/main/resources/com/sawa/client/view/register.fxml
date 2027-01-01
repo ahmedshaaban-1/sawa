@@ -3,48 +3,28 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.shape.Circle?>
-<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.sawa.client.controller.RegisterController"
-            stylesheets="@../css/sawa.css">
-    <left>
-        <VBox alignment="CENTER" spacing="14" prefWidth="380" styleClass="brand-panel">
-            <Pane maxWidth="110" prefHeight="70">
-                <Circle centerX="38" centerY="35" radius="32" styleClass="logo-one"/>
-                <Circle centerX="72" centerY="35" radius="32" styleClass="logo-two"/>
-            </Pane>
-            <Label text="Sawa" styleClass="brand-name"/>
-            <Label text="Chat and call, together." styleClass="brand-text"/>
-        </VBox>
-    </left>
-    <center>
-        <VBox alignment="CENTER_LEFT" spacing="9" styleClass="form-panel">
-            <Label text="Create your account" styleClass="title"/>
-            <VBox spacing="4">
-                <Label text="Name" styleClass="field-label"/>
-                <TextField fx:id="nameField" promptText="Ahmed Mohamed"/>
-            </VBox>
-            <VBox spacing="4">
-                <Label text="Username" styleClass="field-label"/>
-                <TextField fx:id="usernameField" promptText="ahmed_m"/>
-            </VBox>
-            <VBox spacing="4">
-                <Label text="Phone" styleClass="field-label"/>
-                <TextField fx:id="phoneField" promptText="01012345678"/>
-            </VBox>
-            <VBox spacing="4">
-                <Label text="Password" styleClass="field-label"/>
-                <PasswordField fx:id="passwordField" promptText="8 characters or more"/>
-            </VBox>
-            <VBox spacing="4">
-                <Label text="Confirm password" styleClass="field-label"/>
-                <PasswordField fx:id="confirmField" promptText="Type it again"/>
-            </VBox>
-            <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"/>
-            <Button text="Create account" onAction="#onCreate" defaultButton="true" maxWidth="Infinity"
-                    styleClass="button-primary"/>
-            <HBox spacing="6">
-                <Label text="Have an account?"/>
-                <Hyperlink text="Log in" onAction="#onBack"/>
-            </HBox>
-        </VBox>
-    </center>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.sawa.client.controller.RegisterController" stylesheets="@../css/sawa.css">
+  <left>
+    <VBox alignment="CENTER" spacing="14" prefWidth="380" styleClass="brand-panel">
+      <Pane maxWidth="110" prefHeight="70">
+        <Circle centerX="38" centerY="35" radius="32" styleClass="logo-one"/>
+        <Circle centerX="72" centerY="35" radius="32" styleClass="logo-two"/>
+      </Pane>
+      <Label text="Sawa" styleClass="brand-name"/>
+      <Label text="Chat and call, together." styleClass="brand-text"/>
+    </VBox>
+  </left>
+  <center>
+    <VBox alignment="CENTER_LEFT" spacing="9" styleClass="form-panel">
+      <Label text="Create your account" styleClass="title"/>
+      <VBox spacing="4"><Label text="Name" styleClass="field-label"/><TextField fx:id="nameField" promptText="Ahmed Mohamed"/></VBox>
+      <VBox spacing="4"><Label text="Username" styleClass="field-label"/><TextField fx:id="usernameField" promptText="ahmed_m"/></VBox>
+      <VBox spacing="4"><Label text="Phone" styleClass="field-label"/><TextField fx:id="phoneField" promptText="01012345678"/></VBox>
+      <VBox spacing="4"><Label text="Password" styleClass="field-label"/><PasswordField fx:id="passwordField" promptText="8 characters or more"/></VBox>
+      <VBox spacing="4"><Label text="Confirm password" styleClass="field-label"/><PasswordField fx:id="confirmField" promptText="Type it again"/></VBox>
+      <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"/>
+      <Button text="Create account" onAction="#onCreate" defaultButton="true" maxWidth="Infinity" styleClass="button-primary"/>
+      <HBox spacing="6"><Label text="Have an account?"/><Hyperlink text="Log in" onAction="#onBack"/></HBox>
+    </VBox>
+  </center>
 </BorderPane>
